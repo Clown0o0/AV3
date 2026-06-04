@@ -1,4 +1,4 @@
-# AV3 — Sistema AeroCode
+# AV3 — Sistema AeroCode 
 O AeroCode é uma plataforma completa de gerenciamento desenvolvida para a AV3. O ecossistema do projeto é composto por um ecossistema full-stack:
 
 Backend: Node.js, Express, Prisma ORM e MySQL
@@ -7,7 +7,7 @@ Frontend: Next.js
 
 Este documento centraliza as instruções necessárias para configurar o ambiente, preparar o banco de dados e inicializar a aplicação do zero.
 
-#🛠️ Pré-requisitos
+# 🛠️ Pré-requisitos
 Certifique-se de ter instalado em sua máquina:
 
 Node.js (Versão LTS recomendada)
@@ -17,7 +17,7 @@ NPM (Gerenciador de pacotes nativo do Node)
 MySQL Server ativo e em execução
 
 ⚙️ Configuração Inicial
-#1. Instalação de Dependências
+# 1. Instalação de Dependências
 Abra o terminal e execute a instalação dos pacotes para ambas as partes do projeto:
 
 # Instalando pacotes do Backend
@@ -29,7 +29,7 @@ cd ..
 cd frontend-app
 npm install
 
-#2. Variáveis de Ambiente (.env)
+# 2. Variáveis de Ambiente (.env)
 Dentro do diretório backend/, crie um arquivo chamado .env baseando-se estritamente no modelo do arquivo .envexample.txt presente na mesma pasta.
 
 Exemplo de preenchimento obrigatório:
@@ -42,9 +42,9 @@ DB_PASS=SUA_SENHA_AQUI
 DB_NAME=aerocode
 PORT=3001
 
-#⚠️ ATENÇÃO: Mantenha a porta do backend fixada em PORT=3001 e certifique-se de substituir SUA_SENHA_AQUI pela credencial do seu MySQL local. O nome do banco aerocode no final da URL não deve ser alterado.
+# ⚠️ ATENÇÃO: Mantenha a porta do backend fixada em PORT=3001 e certifique-se de substituir SUA_SENHA_AQUI pela credencial do seu MySQL local. O nome do banco aerocode no final da URL não deve ser alterado.
 
-#3. Preparação do Banco de Dados
+# 3. Preparação do Banco de Dados
 Acesse o seu cliente MySQL e execute o comando abaixo para criar a base de dados utilizada pelo Prisma:
 
 CREATE DATABASE aerocode;
@@ -75,7 +75,7 @@ O Backend valida os dados realizando a consulta via Prisma no banco MySQL.
 
 Sendo válidos, a sessão é liberada e o acesso ao sistema é concedido.
 
-#▶️ Executando a Aplicação
+# ▶️ Executando a Aplicação
 Para rodar o projeto completo, você precisará de dois terminais simultâneos:
 
 Terminal 1: Backend
