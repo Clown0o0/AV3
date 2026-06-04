@@ -1,9 +1,11 @@
-# AV3 — Sistema AeroCode 
-O AeroCode é uma plataforma completa de gerenciamento desenvolvida para a AV3. O ecossistema do projeto é composto por um ecossistema full-stack:
+#AeroCode | Sistema de Gestão e Relatórios Aeronáuticos
 
-Backend: Node.js, Express, Prisma ORM e MySQL
 
-Frontend: Next.js
+![Node.js Version](https://img.shields.io/badge/node-%3E%3D%2018.0.0-brightgreen.svg)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat&logo=mysql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
 
 Este documento centraliza as instruções necessárias para configurar o ambiente, preparar o banco de dados e inicializar a aplicação do zero.
 
