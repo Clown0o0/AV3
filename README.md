@@ -1,6 +1,6 @@
-#AeroCode | Sistema de Gestão e Relatórios Aeronáuticos
+# AeroCode | Sistema de Gestão e Relatórios Aeronáuticos
 
-# LEIA ATENTAMENTE A ESSAS DEPENDENCIAS, EXISTEM FUNÇÕES QUE SÓ RODAM COM ELAS:
+## LEIA ATENTAMENTE A ESSAS DEPENDENCIAS, EXISTEM FUNÇÕES QUE SÓ RODAM COM ELAS:
 
 ![Node.js](https://img.shields.io/badge/Node.js-v24.15.0-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
